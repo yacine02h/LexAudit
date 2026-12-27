@@ -1,0 +1,86 @@
+{
+  "id": "general_nda",
+  "name": "Corporate NDA Standard Policy",
+  "name_ar": "سياسة اتفاقية عدم الإفصاح القياسية (NDA)",
+  "jurisdiction": "International / Commercial",
+  "contract_types": ["nda", "confidentiality"],
+  "description": "Standard corporate policy for reviewing Mutual and One-Way Non-Disclosure Agreements.",
+  "rules": [
+    {
+      "id": "NDA-01",
+      "category": "legal_risk",
+      "title": "Perpetual Confidentiality Term",
+      "title_ar": "مدة سرية غير محددة أو أبدية",
+      "severity": "high",
+      "keywords": ["perpetual", "indefinitely", "in perpetuity", "forever", "أبدي", "غير محددة المدة", "دون تحديد مدة"],
+      "description": "Confidentiality obligations should have a reasonable fixed duration (typically 2 to 5 years), except for trade secrets.",
+      "suggested_redline": "The obligations of confidentiality under this Agreement shall survive for a period of three (3) years from the date of disclosure, except with respect to trade secrets, which shall remain protected for so long as they qualify as trade secrets under applicable law."
+    },
+    {
+      "id": "NDA-02",
+      "category": "legal_risk",
+      "title": "Overbroad Definition of Confidential Information",
+      "title_ar": "تعريف فضفاض للمعلومات السرية",
+      "severity": "medium",
+      "keywords": ["all information", "any information whatsoever", "whether marked or not", "oral or written", "جميع المعلومات", "أي معلومات كانت"],
+      "description": "Information disclosed orally should be confirmed in writing within 15-30 days, and standard public-domain exclusions must apply.",
+      "suggested_redline": "Confidential Information means non-public proprietary information marked as 'Confidential' at disclosure, or if disclosed orally, summarized in writing within fifteen (15) days, excluding information that becomes publicly available through no breach of this Agreement."
+    },
+    {
+      "id": "NDA-03",
+      "category": "legal_risk",
+      "title": "Asymmetric Indemnification or Uncapped Liability",
+      "title_ar": "تعويض غير متوازن أو مسؤولية غير محدودة",
+      "severity": "high",
+      "keywords": ["unlimited liability", "indemnify and hold harmless", "all consequential damages", "مسؤولية غير محدودة", "كافة الأضرار غير المباشرة"],
+      "description": "Liability for NDA breach should exclude indirect/consequential damages or be mutually balanced.",
+      "suggested_redline": "Neither party shall be liable for indirect, incidental, or consequential damages arising out of this Agreement, and remedies shall be limited to direct proven damages and equitable relief."
+    },
+    {
+      "id": "NDA-04",
+      "category": "financial_terms",
+      "title": "Automatic Liquidated Damages Penalty",
+      "title_ar": "شرط جزائي تلقائي مبالغ فيه",
+      "severity": "high",
+      "keywords": ["liquidated damages", "penalty", "fine of", "شرط جزائي", "غرامة مالية"],
+      "description": "Fixed monetary penalties without proof of actual harm are unenforceable or commercially risky.",
+      "suggested_redline": "In the event of an actual or threatened breach, the Disclosing Party may seek injunctive relief and recover proven direct damages determined by a court of competent jurisdiction."
+    },
+    {
+      "id": "NDA-05",
+      "category": "financial_terms",
+      "title": "No Fee / No License Implied",
+      "title_ar": "غياب توضيح عدم منح ترخيص أو التزام مالي",
+      "severity": "low",
+      "keywords": ["compensation", "royalty", "fee", "مقابل مالي", "أتعاب"],
+      "description": "An NDA should clarify that no payment obligation or IP license is created by sharing information.",
+      "suggested_redline": "Nothing in this Agreement obligates either party to proceed with any transaction or grants any license or financial entitlement to the other party's Intellectual Property."
+    }
+  ],
+  "required_clauses": [
+    {
+      "id": "NDA-REQ-01",
+      "title": "Standard Exclusions (Public Domain / Prior Knowledge)",
+      "title_ar": "الاستثناءات القياسية (المعلومات المتاحة للعموم)",
+      "keywords": ["public domain", "publicly available", "independently developed", "متاحة للعموم", "معروفة مسبقاً"],
+      "severity": "high",
+      "suggested_clause": "Exclusions: Confidential Information does not include information that (a) is or becomes generally available to the public without breach, (b) was lawfully known prior to disclosure, or (c) is independently developed without use of Confidential Information."
+    },
+    {
+      "id": "NDA-REQ-02",
+      "title": "Return or Destruction of Materials",
+      "title_ar": "إرجاع أو إتلاف الوثائق السرية",
+      "keywords": ["return or destroy", "destruction", "erase", "إرجاع", "إتلاف"],
+      "severity": "medium",
+      "suggested_clause": "Return of Materials: Upon termination or written request, the Receiving Party shall promptly return or certify the destruction of all Confidential Information, subject to standard automated backup retention."
+    },
+    {
+      "id": "NDA-REQ-03",
+      "title": "Compelled Disclosure / Legal Process",
+      "title_ar": "الإفصاح الإلزامي بأمر قضائي",
+      "keywords": ["court order", "subpoena", "compelled by law", "أمر قضائي", "ملزم قانوناً"],
+      "severity": "medium",
+      "suggested_clause": "Compelled Disclosure: If required by law or court order to disclose Confidential Information, the Receiving Party shall provide prompt prior written notice (where legally permitted) to allow the Disclosing Party to seek a protective order."
+    }
+  ]
+}

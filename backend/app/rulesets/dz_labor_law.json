@@ -1,0 +1,86 @@
+{
+  "id": "dz_labor_law",
+  "name": "Algerian Labor Law (Law No. 90-11)",
+  "name_ar": "قانون العمل الجزائري (القانون رقم 90-11 المعدل والمتمم)",
+  "jurisdiction": "Algeria (DZ)",
+  "contract_types": ["employment", "labor", "عمل"],
+  "description": "Compliance ruleset based on Algerian Law No. 90-11 relating to labor relations (probation, CDD/CDI, working hours, notice, non-compete).",
+  "rules": [
+    {
+      "id": "DZ-LAB-01",
+      "category": "legal_risk",
+      "title": "Excessive Probationary Period (Art. 18)",
+      "title_ar": "تجاوز الحد القانوني لفترة التجربة (المادة 18)",
+      "severity": "high",
+      "keywords": ["12 months", "twelve months", "1 year probation", "سنة تجربة", "12 شهرا", "فترة تجربة لمدة سنة"],
+      "description": "Under Algerian Law 90-11 (Art. 18), the probationary period cannot exceed 6 months (or 12 months exclusively for senior/highly qualified executives).",
+      "suggested_redline": "تخضع علاقة العمل لفترة تجربة مدتها ستة (06) أشهر، قابلة للتجديد مرة واحدة فقط في حدود القانون، ويجوز لأي من الطرفين إنهاء العقد خلالها دون تعويض أو مهلة إخطار طبقاً للمادة 18 من القانون 90-11."
+    },
+    {
+      "id": "DZ-LAB-02",
+      "category": "legal_risk",
+      "title": "Unjustified Fixed-Term Contract (CDD) (Art. 12)",
+      "title_ar": "عقد محدد المدة دون تبرير قانوني (المادة 12)",
+      "severity": "high",
+      "keywords": ["fixed-term", "fixed term", "cdd", "محدد المدة", "عقد مؤقت"],
+      "description": "Under Art. 12 of Law 90-11, a fixed-term contract (CDD) is only valid for specific statutory cases (temporary work, replacement, seasonal, periodic work); otherwise it is deemed an open-ended contract (CDI).",
+      "suggested_redline": "يُبرم هذا العقد لمدة محددة قدرها (...) شهراً، وذلك حصراً لتنفيذ مهمة مؤقتة غير متجددة بطبيعتها (أو استخلاف عامل غائب)، طبقاً لأحكام المادة 12 من القانون 90-11."
+    },
+    {
+      "id": "DZ-LAB-03",
+      "category": "legal_risk",
+      "title": "Overbroad Non-Compete Clause",
+      "title_ar": "شرط عدم منافسة تعسفي أو غير مقيد",
+      "severity": "medium",
+      "keywords": ["non-compete", "anywhere in the world", "5 years", "عدم المنافسة", "في أي مكان", "لمدة خمس سنوات"],
+      "description": "Post-termination non-compete restrictions must be limited in duration, geographic scope, and professional activity, and must not violate the constitutional right to work.",
+      "suggested_redline": "يلتزم العامل بعد انتهاء علاقة العمل بعدم استغلال الأسرار المهنية وقوائم الزبائن الخاصة بالمستخدم لمدة لا تتجاوز اثني عشر (12) شهراً وفي نطاق الولاية التي يمارس فيها نشاطه، مقابل تعويض مالي متفق عليه."
+    },
+    {
+      "id": "DZ-LAB-04",
+      "category": "financial_terms",
+      "title": "Working Hours Exceeding Statutory 40h/week (Ord. 97-03)",
+      "title_ar": "تجاوز المدة القانونية للعمل (40 ساعة أسبوعياً)",
+      "severity": "high",
+      "keywords": ["48 hours", "50 hours", "no overtime", "48 ساعة", "50 ساعة", "دون ساعات إضافية", "دون مقابل إضافي"],
+      "description": "Legal weekly working time in Algeria is 40 hours (Ord. 97-03). Hours beyond 40/week must be compensated as overtime (minimum +50% for first 4 hours, +75% thereafter, +100% night/rest days).",
+      "suggested_redline": "تُحدد المدة القانونية للعمل بأربعين (40) ساعة أسبوعياً موزعة على خمسة (05) أيام عمل، وتُعوض أي ساعات إضافية مطلوبة بصفة استثنائية بزيادة لا تقل عن 50% من الأجر الساعي طبقاً للتشريع المعمول به."
+    },
+    {
+      "id": "DZ-LAB-05",
+      "category": "financial_terms",
+      "title": "Arbitrary Salary Deductions or Unclear SNMG",
+      "title_ar": "اقتطاعات تعسفية من الأجر أو عدم احترام الأجر الأدنى (SNMG)",
+      "severity": "high",
+      "keywords": ["deduct", "forfeit salary", "below minimum", "اقتطاع", "حرمان من الأجر", "خصم كامل"],
+      "description": "Wages cannot be arbitrarily withheld as disciplinary fines; salary must respect SNMG and statutory social security (CNAS) & tax (IRG) rules.",
+      "suggested_redline": "يتقاضى العامل أجراً شهرياً صافياً لا يقل عن الأجر الوطني الأدنى المضمون (SNMG)، ويُصرح به لدى مصالح الضمان الاجتماعي (CNAS)، ولا يجوز إجراء أي اقتطاع إلا في الحالات المنصوص عليها قانوناً."
+    }
+  ],
+  "required_clauses": [
+    {
+      "id": "DZ-LAB-REQ-01",
+      "title": "CNAS Social Security Registration",
+      "title_ar": "التصريح لدى الضمان الاجتماعي (CNAS)",
+      "keywords": ["cnas", "social security", "الضمان الاجتماعي", "التأمين الاجتماعي"],
+      "severity": "high",
+      "suggested_clause": "الضمان الاجتماعي: يلتزم المستخدم بالتصريح بالعامل لدى الصندوق الوطني للتأمينات الاجتماعية للعمال الأجراء (CNAS) فور مباشرة العمل ودفع الاشتراكات القانونية المستحقة."
+    },
+    {
+      "id": "DZ-LAB-REQ-02",
+      "title": "Annual Paid Leave (Art. 39-41)",
+      "title_ar": "العطلة السنوية المدفوعة الأجر",
+      "keywords": ["annual leave", "paid leave", "congé annuel", "عطلة سنوية", "إجازة سنوية"],
+      "severity": "medium",
+      "suggested_clause": "العطلة السنوية: يستفيد العامل من عطلة سنوية مدفوعة الأجر تحسب على أساس يومين ونصف (2.5 يوم) عن كل شهر عمل فعلي، بحد أقصى ثلاثين (30) يوماً تقويمياً في السنة."
+    },
+    {
+      "id": "DZ-LAB-REQ-03",
+      "title": "Notice Period (Délai de préavis)",
+      "title_ar": "مهلة الإخطار المسبق عند إنهاء العقد",
+      "keywords": ["notice period", "préavis", "مهلة إخطار", "إشعار مسبق"],
+      "severity": "medium",
+      "suggested_clause": "مهلة الإخطار: في حالة الاستقالة أو التسريح غير التأديبي، يلتزم الطرف المبادر باحترام مهلة إخطار مسبق لا تقل عن شهر واحد (أو حسب الاتفاقية الجماعية)."
+    }
+  ]
+}
