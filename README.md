@@ -4,10 +4,11 @@
 
 **Multi-Step AI Contract Auditing Agent built with LangGraph, FastAPI, and React + TypeScript**
 
-[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph%20%2B%20HITL-1C3C3C?logo=langchain)](https://langchain-ai.github.io/langgraph/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-SSE%20Streaming-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![React + TypeScript](https://img.shields.io/badge/React-TypeScript%20%2B%20Tailwind-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![CI](https://github.com/yacine02h/LexAudit/actions/workflows/ci.yml/badge.svg)](https://github.com/yacine02h/LexAudit/actions/workflows/ci.yml)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB.svg)](https://www.python.org/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph_HITL-1C3C3C.svg)](https://langchain-ai.github.io/langgraph/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-SSE_Streaming-009688.svg)](https://fastapi.tiangolo.com/)
+[![React + TypeScript](https://img.shields.io/badge/React-TypeScript_Tailwind-61DAFB.svg)](https://react.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 *Structured, parallel, and human-verified contract auditing — eliminating single-prompt LLM hallucinations.*
